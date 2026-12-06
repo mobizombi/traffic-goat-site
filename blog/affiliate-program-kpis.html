@@ -33,7 +33,7 @@
       "headline": "Affiliate Program KPIs: The 12 Metrics to Track and What Each One Tells You",
       "description": "Twelve affiliate program KPIs grouped by stage, with formulas, a worked example and a monthly scorecard for finding where a program leaks revenue.",
       "datePublished": "2026-11-02",
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-06",
       "mainEntityOfPage": "https://traffic-goat.com/blog/affiliate-program-kpis.html",
       "image": "https://traffic-goat.com/assets/og-image.png",
       "author": {"@type": "Person", "@id": "https://traffic-goat.com/#adam", "name": "Adam S."},
@@ -45,6 +45,7 @@
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type":"Question","name":"What should an affiliate KPI dashboard include?","acceptedAnswer":{"@type":"Answer","text":"Four things on one screen: the partner pipeline (applications, approvals, activation rate by cohort), partner economics (EPC, conversion and effective commission by partner type), revenue quality (net revenue, reversals, concentration) and a named list of partners who went quiet. Show trends over 12 months rather than single readings."}},
         {"@type":"Question","name":"What are the most important KPIs for an affiliate program?","acceptedAnswer":{"@type":"Answer","text":"If you track only a few, track the activation rate (the share of approved partners who drive a first sale), earnings per click for your partners, partner-sourced revenue net of reversals, and revenue concentration in your top partners. Together they tell you whether partners start, whether promoting you pays, whether the revenue is real, and how fragile the program is."}},
         {"@type":"Question","name":"What is a good conversion rate for affiliate traffic?","acceptedAnswer":{"@type":"Answer","text":"It depends on your price point, your offer and the partner type, so a number from another program tells you little. The useful comparison is internal: affiliate traffic against your other channels to the same page, and each partner type against the others. If affiliate visitors convert far below your own organic visitors on the same page, look at intent mismatch and landing pages before blaming partners."}},
         {"@type":"Question","name":"How do you calculate earnings per click (EPC) for an affiliate program?","acceptedAnswer":{"@type":"Answer","text":"Divide the total commission you paid or approved to partners in a period by the number of clicks they sent in the same period. Calculate it per partner and per partner type as well as for the whole program, and use approved commissions rather than pending ones so reversals do not inflate it."}},
@@ -184,6 +185,30 @@
   <p>Read the scorecard as a set of trends, not single readings. Add customer retention for partner-referred cohorts once a quarter, because it needs time to mean anything.</p>
   <p>The last column matters more than it looks. A named list of partners who went quiet is the only metric on the sheet that tells you who to call.</p>
 
+  <h2 id="affiliate-kpi-dashboard">Affiliate marketing KPI dashboard: what to put on it</h2>
+  <p><strong>Short answer:</strong> an affiliate KPI dashboard should show the chain from partner to profit on one screen: recruitment and activation at the top, partner economics (EPC, conversion, effective commission) in the middle, net revenue and reversals below that, and a named list of partners who went quiet. Every number needs a trend line, not just this month's value.</p>
+  <p>The scorecard above is the data. The dashboard is how you read it in two minutes. A layout that works for most programs has four panels:</p>
+  <table class="article-table">
+    <caption>A four-panel affiliate KPI dashboard</caption>
+    <thead>
+      <tr><th scope="col">Panel</th><th scope="col">KPIs</th><th scope="col">Show it as</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">1. Pipeline</th><td data-label="KPIs">Qualified applications, approvals, median days to first click, activation rate by monthly cohort</td><td data-label="Show it as">A cohort table: one row per approval month, the share active at 30, 60 and 90 days</td></tr>
+      <tr><th scope="row">2. Partner economics</th><td data-label="KPIs">EPC, click-to-sale conversion and effective commission rate, split by your two or three main partner types</td><td data-label="Show it as">One line per partner type over 12 months, so a falling group stands out</td></tr>
+      <tr><th scope="row">3. Revenue quality</th><td data-label="KPIs">Net partner-sourced revenue, reversal rate, top-five concentration, quarterly retention of partner-referred customers</td><td data-label="Show it as">Gross and net revenue on the same chart, with the gap between them visible</td></tr>
+      <tr><th scope="row">4. Action list</th><td data-label="KPIs">Partners who went quiet, partners with reversal rates well above the program, new partners with no click after 14 days</td><td data-label="Show it as">A plain table of names, last sale date and owner, not a chart</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Where the data comes from:</strong> clicks, sales, commissions and partner status come from your affiliate platform's export or API. Refunds, cancellations and retention come from your billing or ecommerce system, matched on order or customer ID. Your web analytics adds landing page conversion for affiliate traffic. A spreadsheet or a free reporting tool such as Looker Studio connected to those exports is enough. A dedicated BI tool only pays off once you have several programs or brands.</p>
+  <p><strong>Three alerts worth setting,</strong> because a monthly dashboard is too slow for them:</p>
+  <ul>
+    <li>A top-ten partner with no sales for 7 days. That is usually a broken link, a lost placement or a competitor deal, and the first week is when it is easiest to recover.</li>
+    <li>Program-wide conversion falling by a third or more against the previous four weeks. That pattern points to tracking or checkout, not to partners.</li>
+    <li>Reversals for one partner climbing well above the program rate in a month.</li>
+  </ul>
+  <p><strong>The common failure</strong> is a dashboard built around gross revenue and clicks, because those are the numbers the platform shows first. It looks busy, it trends up most months, and it hides the activation and reversal problems that decide whether next quarter is up or down.</p>
+
   <h2>Common measurement mistakes</h2>
   <ul>
     <li><strong>Counting total partners as a success metric.</strong> A growing list of inactive accounts is not growth. Report active partners instead.</li>
@@ -196,6 +221,9 @@
   <p>Metrics are how we find the leak, but not where we stop. In a program review we rate six elements: recruitment, activation, payout structure, retention, tracking and creative. The KPIs above map onto those six, which is why a weak reading points to a specific part of the program to fix.</p>
 
   <h2>Frequently asked questions</h2>
+
+  <h3>What should an affiliate KPI dashboard include?</h3>
+  <p>Four things on one screen: the partner pipeline (applications, approvals, activation rate by cohort), partner economics (EPC, conversion and effective commission by partner type), revenue quality (net revenue, reversals, concentration) and a named list of partners who went quiet. Show trends over 12 months rather than single readings.</p>
 
   <h3>What are the most important KPIs for an affiliate program?</h3>
   <p>If you track only a few, track the activation rate (the share of approved partners who drive a first sale), earnings per click for your partners, partner-sourced revenue net of reversals, and revenue concentration in your top partners. Together they tell you whether partners start, whether promoting you pays, whether the revenue is real, and how fragile the program is.</p>
