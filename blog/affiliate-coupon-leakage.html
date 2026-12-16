@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliate Coupon Leakage: How to Find and Fix It - Traffic Goat</title>
+  <meta name="description" content="Coupon leakage pays affiliates for sales you already had. How codes leak, how to measure it in 30 minutes and rules that fix it without losing partners." />
+  <meta property="og:title" content="Affiliate Coupon Leakage: How Coupon Sites and Extensions Take Credit for Sales" />
+  <meta property="og:description" content="Coupon sites, browser extensions and leaked partner codes can take credit for sales your content partners or your own checkout already closed. How to spot it, measure it and fix it." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://traffic-goat.com/blog/affiliate-coupon-leakage.html" />
+  <meta property="og:image" content="https://traffic-goat.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Affiliate Coupon Leakage: How Coupon Sites and Extensions Take Credit for Sales" />
+  <meta name="twitter:description" content="Coupon sites, browser extensions and leaked partner codes can take credit for sales your content partners or your own checkout already closed. How to spot it, measure it and fix it." />
+  <meta name="twitter:image" content="https://traffic-goat.com/assets/og-image.png" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJLZ3XMCFH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-WJLZ3XMCFH');
+  </script>
+  <link rel="canonical" href="https://traffic-goat.com/blog/affiliate-coupon-leakage.html" />
+  <link rel="stylesheet" href="../styles.css?v=20261115" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "Affiliate Coupon Leakage: How Coupon Sites and Extensions Take Credit for Sales", "description": "How affiliate coupon leakage happens (coupon sites, browser extensions, leaked partner codes), how to measure it from your own order data, and the terms, code and tracking rules that fix it.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://traffic-goat.com/blog/affiliate-coupon-leakage.html", "image": "https://traffic-goat.com/assets/og-image.png", "author": {"@type": "Person", "@id": "https://traffic-goat.com/#adam", "name": "Adam S."}, "publisher": {"@type": "Organization", "@id": "https://traffic-goat.com/#org", "name": "Traffic Goat", "logo": {"@type": "ImageObject", "url": "https://traffic-goat.com/assets/traffic-goat-logo.png"}}}
+  </script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is affiliate coupon leakage?", "acceptedAnswer": {"@type": "Answer", "text": "Coupon leakage is when a coupon site, browser extension or leaked partner code gets the commission for a sale that another partner, or your own marketing, already earned. It usually happens at checkout: a buyer sees a coupon box, searches for a code, clicks a coupon link, and that last click replaces the earlier partner's credit."}}, {"@type": "Question", "name": "Are coupon affiliates bad for my program?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. Some coupon and cashback partners bring new customers who would not have bought otherwise. The problem is paying full commission on buyers who were already at checkout. Measure new-customer rate and click-to-order time per partner, then pay coupon partners on the value they add."}}, {"@type": "Question", "name": "How do I stop browser extensions from overwriting affiliate cookies?", "acceptedAnswer": {"@type": "Answer", "text": "Write it into your terms: no commission on clicks the user did not choose, and no code or cookie applied without a user action. Watch for clicks that arrive from your own checkout or cart pages, and for orders placed within a minute or two of the click. Since June 2025 the Chrome Web Store also requires extensions to apply affiliate links only after a user action and only when they give a real benefit."}}, {"@type": "Question", "name": "Should I use single-use coupon codes for affiliates?", "acceptedAnswer": {"@type": "Answer", "text": "For high-value discounts, yes. Single-use or partner-locked codes stop a code from spreading to coupon sites. For creator and influencer partners, a named code tied to one partner is fine, as long as your platform credits the code owner and you check where the code appears."}}, {"@type": "Question", "name": "Should coupon codes beat the affiliate cookie in attribution?", "acceptedAnswer": {"@type": "Answer", "text": "Decide and write it down. A common rule is that a partner-assigned code credits that partner even without a click, and a code that is not assigned to any partner never earns a commission. What matters most is that the rule is the same on the program page, in the agreement and in the tracking platform."}}]}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="../index.html#top"><img class="logo-mark" src="../assets/traffic-goat-logo.png" alt="" width="44" height="44" /><span>Traffic Goat</span></a>
+    <nav>
+      <a href="../index.html#findings">The findings</a>
+      <a href="../index.html#scope">Scope</a>
+      <a href="../index.html#surveyor">Surveyor</a>
+      <a href="../index.html#insights">Insights</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="social-links social-links--nav" aria-label="Traffic Goat social profiles">
+        <a href="https://www.linkedin.com/company/trafficgoat" target="_blank" rel="noopener noreferrer" aria-label="Traffic Goat on LinkedIn">in</a>
+        <a href="https://www.facebook.com/profile.php?id=61590358515349" target="_blank" rel="noopener noreferrer" aria-label="Traffic Goat on Facebook">f</a>
+      </div>
+      <a class="nav-cta" href="../index.html#fees" data-track="nav-audit">Request Audit</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<article class="container article">
+  <a class="back-link" href="../index.html#insights">&larr; Back to Insights</a>
+  <span class="eyebrow">Affiliate Systems</span>
+  <h1>Affiliate Coupon Leakage: How Coupon Sites and Extensions Take Credit for Sales</h1>
+  <p class="article-meta">Traffic Goat Insights - By Adam S.</p>
+
+  <p>A buyer reads a review, clicks the reviewer's link, adds your product to the cart and reaches checkout. There is an empty "Discount code" box. They open a new tab, search "[your brand] coupon", click the first coupon site and come back with a code. The review site did the selling. The coupon site gets the commission.</p>
+
+  <p>That is coupon leakage: <strong>commission paid to a coupon site, browser extension or leaked partner code for a sale that someone else already earned.</strong> You pay for the sale once in commission and once in discount, and the partner who actually sent the buyer sees a click with no sale and slowly stops promoting you.</p>
+
+  <p>This guide covers the three ways it happens, how to measure it from your own order data in about 30 minutes, and the rules that fix it without throwing out coupon partners who do bring new customers.</p>
+
+  <h2>Short answer</h2>
+  <p>Coupon leakage happens at checkout, through the last click. To find it, compare each coupon partner's <strong>new-customer rate</strong> and <strong>click-to-order time</strong> with your other partners. Orders placed a minute or two after the click, mostly by returning customers, are a strong sign the partner closed a sale it did not create. To fix it, write coupon rules into your terms, tie codes to the partner who owns them, stop paying on codes nobody was assigned, and decide in writing whether a partner code or the last click wins.</p>
+
+  <h2>Three ways coupon leakage happens</h2>
+  <h3>1. Coupon sites that rank for your brand</h3>
+  <p>Coupon and voucher sites build pages for "[brand] coupon", "[brand] promo code" and "[brand] discount". The people searching those terms have usually already decided to buy. Some of these pages list codes that work, some list expired or invented codes, and many send the visitor through an affiliate link on the way to your site. Either way, their click is the last click before the order.</p>
+
+  <h3>2. Browser extensions at checkout</h3>
+  <p>Coupon and cashback extensions watch for a checkout page and offer to test codes. When the buyer accepts, the extension can open an affiliate link in the background and replace the existing click. In December 2024 a widely watched video investigation into a major coupon extension alleged that this was happening to creators' links, and lawsuits followed. In March 2025 Google tightened the <a href="https://developer.chrome.com/blog/cws-policy-update-affiliate-ads-2025" target="_blank" rel="noopener noreferrer">Chrome Web Store affiliate ads policy</a>: from June 2025, extensions may apply an affiliate link, code or cookie only after a user action, only when the user gets a real benefit such as a discount or cashback, and only when the affiliate program is disclosed. The policy covers one store. Your terms still need to say what you pay for.</p>
+
+  <h3>3. Partner codes that escape</h3>
+  <p>You give a creator a code like JANE15 so her followers get 15 percent off and she gets credit even without a click. Within weeks the code is on several coupon sites and inside extension databases. Every order with that code now credits her, or the coupon site that listed it, depending on how your platform reads codes and clicks. Neither outcome is what you agreed to.</p>
+
+  <h2>How to tell whether you have it</h2>
+  <p>You do not need a special tool. Export the last 90 days of affiliate orders with partner, partner type, click time, order time, customer status (new or returning), coupon code used and order value. Then look for these signals:</p>
+  <ul>
+    <li><strong>Click-to-order time.</strong> A content partner's buyers usually take hours or days. If most of a partner's orders arrive one or two minutes after the click, the click happened at checkout.</li>
+    <li><strong>New-customer rate.</strong> If a partner's orders are mostly returning customers, it is paying itself on buyers you already had.</li>
+    <li><strong>Referring page of the click.</strong> Clicks whose referrer is your own cart or checkout page are almost always extensions or a buyer who went looking for a code.</li>
+    <li><strong>Codes used by the wrong partner.</strong> Count orders where the code belongs to partner A but the click credited partner B, or where the code was never assigned to anyone.</li>
+    <li><strong>Discount stacking.</strong> Orders that carry both a sitewide sale and a partner code, at full commission, cost more than they look.</li>
+    <li><strong>Review partners with traffic and no sales.</strong> If your best content partners report steady clicks but few conversions while coupon partners grow, the credit may be moving at checkout.</li>
+  </ul>
+
+  <h2>A 30-minute leakage check</h2>
+  <ol>
+    <li>Split the 90-day export into partner types: content and review, creators, coupon and cashback, loyalty, other.</li>
+    <li>For each type, work out the share of orders, the share of commission, the new-customer rate and the median click-to-order time.</li>
+    <li>Flag every partner with a median click-to-order time under 5 minutes and a new-customer rate clearly below your program average.</li>
+    <li>List every coupon code used on an affiliate order. Mark which are assigned to a partner and which are not.</li>
+    <li>Search "[your brand] coupon" and "[your brand] promo code" and open the top five results. Note which of your codes appear there, and whether each one is a partner-assigned code.</li>
+    <li>Install the two or three coupon extensions your buyers are most likely to use in a clean browser profile, click a partner link, go to checkout, and watch whether the affiliate credit changes when you accept the extension's offer.</li>
+    <li>Add up the commission on flagged orders. That figure, plus the discount on those orders, is your rough monthly leakage.</li>
+  </ol>
+  <p>The number is an estimate, not a verdict. Some flagged orders are real new customers. But it tells you whether coupon leakage is a rounding error or one of your biggest program costs, and it shows which partners to talk to first.</p>
+
+  <h2>The rules that fix it</h2>
+  <ul>
+    <li><strong>Write a coupon policy into your terms.</strong> Which codes partners may publish, that unpublished codes may not be listed, and that commission on an unassigned or leaked code can be reversed. See <a href="affiliate-program-terms-and-conditions.html">affiliate program terms and conditions</a> for where this sits.</li>
+    <li><strong>Decide the attribution rule for codes.</strong> A common rule: a partner-assigned code credits its owner even without a click, and a code nobody was assigned never earns commission. Put the same rule on the program page, in the agreement and in the platform settings.</li>
+    <li><strong>Lock the high-value codes.</strong> Use single-use or partner-locked codes for large discounts. Keep public sitewide codes for your own marketing, not for partners to list.</li>
+    <li><strong>Pay coupon partners on what they add.</strong> A lower rate for returning customers, or a higher rate for new customers, keeps the partners that grow the business and removes the incentive to farm checkout traffic. More options are in <a href="affiliate-commission-structure.html">affiliate commission structure</a>.</li>
+    <li><strong>Require a user action for extensions.</strong> State that commission is paid only on links and codes the buyer chose, and reserve the right to reverse orders where a cookie was replaced without one.</li>
+    <li><strong>Make the coupon box quieter.</strong> A collapsed "Have a code?" link instead of a big empty field sends fewer buyers off to search. Test it, because it can also lower conversion for buyers who do have a code.</li>
+    <li><strong>Check monthly.</strong> Rerun the 30-minute check. Leaked codes come back, and new coupon pages appear every season.</li>
+  </ul>
+
+  <h2>Do not throw out every coupon partner</h2>
+  <p>Coupon, cashback and loyalty partners are not the enemy. Some of them bring new customers who compare prices and would have bought elsewhere. Some run newsletters and apps with real audiences. The goal is not to remove them; it is to stop paying full commission on sales that were already closed, so that the partners who create demand get the credit and keep promoting you. More on that is in <a href="why-affiliates-stop-promoting.html">why affiliates stop promoting your program</a>.</p>
+
+  <h2>What we find most often in live programs</h2>
+  <ul>
+    <li><strong>No coupon rule at all.</strong> The terms cover brand bidding and spam but say nothing about codes, so every leaked code is a dispute with no answer.</li>
+    <li><strong>The page and the platform disagree.</strong> The program page says coupon sites need approval; the network listing accepts all of them automatically.</li>
+    <li><strong>One code does everything.</strong> The same 10 percent code runs in email, paid social and three creator deals, so the platform cannot tell who earned the order.</li>
+    <li><strong>Nobody looks at click-to-order time.</strong> It is the fastest leakage signal, and most reports do not show it by default.</li>
+  </ul>
+  <p>Coupon leakage is one of several ways partner credit goes missing. The wider list is in <a href="affiliate-tracking-issues.html">affiliate tracking issues</a> and <a href="affiliate-fraud-detection.html">affiliate fraud detection</a>.</p>
+
+  <h2>When an audit is worth it</h2>
+  <p>The 30-minute check tells you whether there is a problem. An outside audit helps when you need to know how big it is, which partners it involves and what to change first. It makes sense when:</p>
+  <ul>
+    <li>Coupon and cashback partners take a growing share of commission while total sales stay flat.</li>
+    <li>Content or creator partners say their sales are being taken at checkout, and you cannot show them otherwise.</li>
+    <li>Your codes are on coupon sites you never approved.</li>
+    <li>You are about to change your attribution rules or commission rates and want to know what it will cost and what it will win back.</li>
+  </ul>
+  <p>For the full self-check across tracking, terms, partners and payouts, see the free <a href="affiliate-program-audit-checklist.html">affiliate program audit checklist</a>.</p>
+
+  <h2>What we offer</h2>
+  <p>Our audits review how the program is set up and run, including tracking, attribution, terms and partner mix, from a commercial point of view. They are not a legal review. They are priced in the open on the <a href="../index.html#fees">fee schedule</a>:</p>
+  <ul>
+    <li><strong>Express Audit - $297 one-off.</strong> AI-accelerated, senior-reviewed. The fastest way to know what is broken.
+      <ul>
+        <li>Full program health scorecard</li>
+        <li>Competitor payout benchmark</li>
+        <li>Your top 3 revenue leaks</li>
+        <li>Prioritised 30-day action plan</li>
+        <li>Delivered in 48 hours</li>
+      </ul>
+    </li>
+    <li><strong>Full Audit and Strategy Call - $1,950 one-off.</strong> Everything in Express, plus a working session and a real roadmap.
+      <ul>
+        <li>Everything in the Express Audit</li>
+        <li>Deep recruitment and retention plan</li>
+        <li>60-minute strategy call, recorded</li>
+        <li>Custom 30-day growth roadmap</li>
+        <li>2 weeks of follow-up support</li>
+      </ul>
+    </li>
+  </ul>
+  <p>Both audits carry the same undertaking: if the survey does not identify at least 10x its fee in recoverable revenue, say so within 7 days and the fee is refunded in full.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is affiliate coupon leakage?</h3>
+  <p>Coupon leakage is when a coupon site, browser extension or leaked partner code gets the commission for a sale that another partner, or your own marketing, already earned. It usually happens at checkout: a buyer sees a coupon box, searches for a code, clicks a coupon link, and that last click replaces the earlier partner's credit.</p>
+  <h3>Are coupon affiliates bad for my program?</h3>
+  <p>Not by default. Some coupon and cashback partners bring new customers who would not have bought otherwise. The problem is paying full commission on buyers who were already at checkout. Measure new-customer rate and click-to-order time per partner, then pay coupon partners on the value they add.</p>
+  <h3>How do I stop browser extensions from overwriting affiliate cookies?</h3>
+  <p>Write it into your terms: no commission on clicks the user did not choose, and no code or cookie applied without a user action. Watch for clicks that arrive from your own checkout or cart pages, and for orders placed within a minute or two of the click. Since June 2025 the Chrome Web Store also requires extensions to apply affiliate links only after a user action and only when they give a real benefit.</p>
+  <h3>Should I use single-use coupon codes for affiliates?</h3>
+  <p>For high-value discounts, yes. Single-use or partner-locked codes stop a code from spreading to coupon sites. For creator and influencer partners, a named code tied to one partner is fine, as long as your platform credits the code owner and you check where the code appears.</p>
+  <h3>Should coupon codes beat the affiliate cookie in attribution?</h3>
+  <p>Decide and write it down. A common rule is that a partner-assigned code credits that partner even without a click, and a code that is not assigned to any partner never earns a commission. What matters most is that the rule is the same on the program page, in the agreement and in the tracking platform.</p>
+
+  <div class="article-cta">
+    <p><strong>How much of your commission goes to sales you already had?</strong> The <a href="../index.html#fees">Affiliate Program Audit</a> checks your coupon rules, code attribution and tracking against what the program actually credits, sizes the leakage by partner and ranks the fixes by revenue impact. Express Audit $297, Full Audit $1,950, both fixed-fee and one-off.</p>
+    <a class="btn btn-primary" href="../index.html#fees" data-track="end-audit-affiliate-coupon-leakage">Request Audit</a>
+  </div>
+  <h2>Related reading</h2>
+  <ul>
+    <li><a href="affiliate-tracking-issues.html">Affiliate tracking issues: why partner sales go missing and how to fix them</a></li>
+    <li><a href="affiliate-cookie-duration.html">Affiliate cookie duration: how long should your cookie window be?</a></li>
+    <li><a href="affiliate-commission-structure.html">Affiliate commission structure: models, examples and how to choose</a></li>
+    <li><a href="affiliate-program-terms-and-conditions.html">Affiliate program terms and conditions: what to include and why</a></li>
+    <li><a href="affiliate-fraud-detection.html">Affiliate fraud detection: how to audit affiliate traffic quality</a></li>
+    <li><a href="why-affiliates-stop-promoting.html">Why affiliates stop promoting your program</a></li>
+    <li><a href="index.html">All affiliate program guides</a></li>
+    <li><a href="../revenue-leak-calculator.html">Free revenue leak calculator</a></li>
+  </ul>
+</article>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="logo" href="../index.html#top"><img class="logo-mark" src="../assets/traffic-goat-logo.png" alt="" width="44" height="44" /><span>Traffic Goat</span></a><p>AI Revenue Systems | Affiliate Growth | Monetization Infrastructure</p></div>
+    <div><a href="../index.html#findings">The findings</a><a href="../index.html#surveyor">Surveyor</a><a href="../index.html#fees">Fee schedule</a></div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-track]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (typeof gtag === "function") {
+        gtag("event", "cta_click", { cta: link.dataset.track, destination: link.getAttribute("href"), page: location.pathname });
+      }
+    });
+  });
+</script>
+</body>
+</html>
