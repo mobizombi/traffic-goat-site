@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliate Attribution Models: Who Gets the Credit - Traffic Goat</title>
+  <meta name="description" content="Last click, first click and split attribution: how each model changes who your affiliate program pays, the overlap with paid search, and a check to run." />
+  <meta property="og:title" content="Affiliate Attribution Models: Who Gets Credit When Channels Overlap" />
+  <meta property="og:description" content="How last-click, first-click and split attribution change which partners your affiliate program pays, the overlap with paid search and email, and a check to run on your own data." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://traffic-goat.com/blog/affiliate-attribution-models.html" />
+  <meta property="og:image" content="https://traffic-goat.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Affiliate Attribution Models: Who Gets Credit When Channels Overlap" />
+  <meta name="twitter:description" content="How last-click, first-click and split attribution change which partners your affiliate program pays, the overlap with paid search and email, and a check to run on your own data." />
+  <meta name="twitter:image" content="https://traffic-goat.com/assets/og-image.png" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJLZ3XMCFH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-WJLZ3XMCFH');
+  </script>
+  <link rel="canonical" href="https://traffic-goat.com/blog/affiliate-attribution-models.html" />
+  <link rel="stylesheet" href="../styles.css?v=20261115" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "Affiliate Attribution Models: Who Gets Credit When Channels Overlap", "description": "An operator's guide to affiliate attribution models: last click, first click, first-click protection, split credit, partner-type commission and coupon-code attribution, how each changes who the program pays, de-duplication with paid search and email, how to choose a model and an attribution check on your own data.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": "https://traffic-goat.com/blog/affiliate-attribution-models.html", "image": "https://traffic-goat.com/assets/og-image.png", "author": {"@type": "Person", "@id": "https://traffic-goat.com/#adam", "name": "Adam S."}, "publisher": {"@type": "Organization", "@id": "https://traffic-goat.com/#org", "name": "Traffic Goat", "logo": {"@type": "ImageObject", "url": "https://traffic-goat.com/assets/traffic-goat-logo.png"}}}
+  </script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is affiliate attribution?", "acceptedAnswer": {"@type": "Answer", "text": "Affiliate attribution is the rule that decides which partner earns the commission when a buyer touched more than one affiliate, or an affiliate and another channel, before buying. It is set in the tracking platform, written in the program terms and affected by how paid search, email and other channels are allowed to override affiliate credit."}}, {"@type": "Question", "name": "What attribution model do most affiliate programs use?", "acceptedAnswer": {"@type": "Answer", "text": "Most affiliate programs use last click: the last affiliate click inside the attribution window earns the full commission. It is the default in almost every affiliate platform and network because it is simple to apply and to explain."}}, {"@type": "Question", "name": "Is last-click attribution bad for affiliate programs?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. For quick, low-price purchases with short journeys it works well. For considered purchases with long research, it tends to pay the partner closest to checkout, often coupon and cashback sites, and underpay the content partners who introduced the buyer."}}, {"@type": "Question", "name": "What is affiliate de-duplication?", "acceptedAnswer": {"@type": "Answer", "text": "De-duplication is the rule for sales that both an affiliate and another channel, such as paid search or email, can claim. Some programs let the other channel win and reverse the commission, some pay both, some pay the affiliate. The rule should be written in the terms so partners can see it."}}, {"@type": "Question", "name": "Can I change my affiliate attribution model?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your platform supports the new model. Announce the change to partners in advance, apply it only to clicks after the change date, update the terms and the program page, and check two to three months later which partner types gained or lost commission."}}]}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="../index.html#top"><img class="logo-mark" src="../assets/traffic-goat-logo.png" alt="" width="44" height="44" /><span>Traffic Goat</span></a>
+    <nav>
+      <a href="../index.html#findings">The findings</a>
+      <a href="../index.html#scope">Scope</a>
+      <a href="../index.html#surveyor">Surveyor</a>
+      <a href="../index.html#insights">Insights</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="social-links social-links--nav" aria-label="Traffic Goat social profiles">
+        <a href="https://www.linkedin.com/company/trafficgoat" target="_blank" rel="noopener noreferrer" aria-label="Traffic Goat on LinkedIn">in</a>
+        <a href="https://www.facebook.com/profile.php?id=61590358515349" target="_blank" rel="noopener noreferrer" aria-label="Traffic Goat on Facebook">f</a>
+      </div>
+      <a class="nav-cta" href="../index.html#fees" data-track="nav-audit">Request Audit</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<article class="container article">
+    <a class="back-link" href="/blog/">&larr; All affiliate program guides</a>
+  <span class="eyebrow">Affiliate Systems</span>
+  <h1>Affiliate Attribution Models: Who Gets Credit When Channels Overlap</h1>
+  <p class="article-meta">Traffic Goat Insights - By Adam S.</p>
+
+  <p>A buyer reads a review on a content partner's site, clicks through, leaves, sees a retargeting ad a week later, opens your newsletter, and finally buys after searching your brand name and grabbing a code from a coupon extension. Five touches. Your analytics tool credits paid search. Your affiliate platform credits the coupon extension. The review site that started it gets nothing, and stops writing about you.</p>
+
+  <p>Affiliate attribution is <strong>the rule that decides which partner, if any, earns the commission when a sale had more than one touch</strong>. It is set partly in your tracking platform, partly in your terms and partly in how your other channels are allowed to override affiliate credit. Most programs never chose their rule on purpose. They inherited the platform default.</p>
+
+  <p>This guide covers the common attribution models, how they change who your program pays, the overlap problem between affiliates and your own channels, and a check you can run on your own data before you change anything.</p>
+
+  <h2>Short answer</h2>
+  <p>Most affiliate programs use last click: the most recent affiliate click inside the attribution window gets the full commission. It is simple and every platform supports it, but it pays the partner closest to checkout, which often means coupon and cashback sites, and pays little to the content partners who start the purchase. Pick your model on purpose, write it in the terms and on the program page, decide in writing how affiliate credit interacts with paid search, email and other channels, and check twice a year who your model actually pays.</p>
+
+  <h2>Attribution models used in affiliate programs</h2>
+  <p>The names vary by platform. These are the ones you will meet.</p>
+  <ul>
+    <li><strong>Last click.</strong> The last affiliate click before the sale wins 100 percent of the commission. The default in almost every affiliate platform and network. Easy to explain, easy to audit, and it rewards whoever is closest to the checkout.</li>
+    <li><strong>First click.</strong> The first affiliate click wins, as long as the window is still open. Rewards discovery partners, such as reviewers and content sites. Rare as a full model, because late partners have no reason to push a buyer who is already "taken".</li>
+    <li><strong>Last click with first-click protection</strong> (sometimes called "lock" or "no override"). The first partner keeps the sale for a set number of days unless the buyer clicks a different partner's link. Some platforms offer it as a setting; many do not.</li>
+    <li><strong>Split or multi-touch.</strong> Each affiliate who touched the buyer gets a share: equal split, a bigger share for first and last, or a weighting by partner type. Fairer on paper, harder to explain, and it needs tracking that sees every touch.</li>
+    <li><strong>Commission by partner type or by role.</strong> Not an attribution model in the strict sense, but often used instead of one: content partners earn a higher rate, coupon and cashback partners a lower one, or a bonus is paid when a content click is followed by a coupon click. See <a href="affiliate-commission-structure.html">affiliate commission structure</a> for the rate side.</li>
+    <li><strong>Coupon-code attribution.</strong> A sale is credited to the partner whose code was used, whether or not they had a tracked click. Common with influencers and podcasts. It can override a click-based model, so your terms need to say which wins.</li>
+  </ul>
+
+  <h2>How the model changes who you pay</h2>
+  <p>The same 100 sales can pay out to a very different partner mix depending on the rule. The pattern is predictable:</p>
+  <ul>
+    <li><strong>Last click shifts commission toward the end of the journey.</strong> Coupon sites, cashback portals, browser extensions and brand-search partners show up last, so they collect a share of commission that is often larger than the share of buyers they actually brought.</li>
+    <li><strong>First click and splits shift money toward discovery.</strong> Reviewers, comparison sites, newsletters and creators get paid for the buyers they introduced, even when someone else closed.</li>
+    <li><strong>Content partners notice before you do.</strong> When they see clicks in their own analytics and no matching commission in yours, they move your product down the page or off it. See <a href="why-affiliates-stop-promoting.html">why affiliates stop promoting your program</a>.</li>
+  </ul>
+  <p>No model is correct for every program. A low-price, impulse product with short journeys loses little under last click. A considered purchase with a long research phase - software, finance, travel, high-ticket ecommerce - usually loses its best content partners if last click is left alone.</p>
+
+  <h2>The bigger problem: affiliates vs your own channels</h2>
+  <p>Partner-vs-partner rules get most of the attention. In audits, the larger leak is usually the rule between affiliates and everything else: paid search, paid social, email, organic and direct. This is often called de-duplication.</p>
+  <ul>
+    <li><strong>No de-duplication at all.</strong> The affiliate platform pays on every tracked sale, and your ad platform also claims the same sale. Two channels report the same revenue. Nobody overpays a partner directly, but your blended cost per sale is understated and the affiliate channel looks either better or worse than it is.</li>
+    <li><strong>Silent de-duplication.</strong> Another channel "wins" the order after the fact and the affiliate commission is quietly reversed, under a rule the partner never saw. To the partner it looks like you took the sale back. The <a href="affiliate-commission-reversals.html">commission reversals guide</a> lists this as one of the reversals that break trust.</li>
+    <li><strong>Brand search overlap.</strong> A buyer clicks a partner's review, then searches your brand and clicks your own ad. Under a strict "last paid channel wins" rule, you pay the search engine and not the partner who created the demand. Under no rule, you pay both.</li>
+    <li><strong>Email and logged-in customers.</strong> Existing customers clicking a coupon or cashback link before a repeat purchase. Whether that should pay a commission is a business decision. It should be a written one.</li>
+  </ul>
+  <p>The fix is not a perfect model. It is one written rule that your affiliate platform, your analytics and your finance team all apply the same way, and that partners can read before they promote you.</p>
+
+  <h2>How to choose a model</h2>
+  <ol>
+    <li><strong>Look at your buyer journey first.</strong> How many days and how many touches between first visit and purchase? Short and single-touch: last click is fine. Long and multi-touch: last click will underpay discovery. The <a href="affiliate-cookie-duration.html">cookie duration guide</a> shows how to measure time to purchase.</li>
+    <li><strong>Look at your partner mix.</strong> If most commission already goes to coupon, cashback and loyalty partners, last click is doing what it always does. Decide whether that is the mix you want.</li>
+    <li><strong>Check what your platform can actually do.</strong> Some platforms only support last click. Some can lock the first partner or split by partner type. Do not write a rule in the terms that the platform cannot apply.</li>
+    <li><strong>Prefer simple rules partners can check.</strong> A rule a partner can understand from the program page beats a clever model nobody can verify. A common middle path is last click plus a lower rate for coupon and cashback partners, or a small bonus when a content click is followed by a coupon click.</li>
+    <li><strong>Write the cross-channel rule.</strong> Say whether paid search, email or direct traffic can override an affiliate click, and when. If they never override it, say that too.</li>
+    <li><strong>Change it forward, never backward.</strong> A new attribution rule applies to clicks after the date you announce it, not to sales already tracked. Give partners notice.</li>
+  </ol>
+
+  <h2>The attribution check (one afternoon)</h2>
+  <p>You need a conversion export from your affiliate platform for the last 90 days with partner, partner type, click date, order date and order ID, plus an orders export from your analytics or store with the channel each order was credited to.</p>
+  <ol>
+    <li><strong>Commission share by partner type.</strong> Group partners into content, coupon/cashback, loyalty, influencer, paid/PPC and other. Compare each group's share of commission with its share of new customers. A group that takes a much bigger share of commission than of new customers is benefiting from the model.</li>
+    <li><strong>Time from click to order.</strong> For each partner type, how long between the winning click and the order? Coupon and extension clicks that land minutes before checkout on buyers who were already in the cart are the classic sign. See <a href="affiliate-coupon-leakage.html">affiliate coupon leakage</a>.</li>
+    <li><strong>Double counting.</strong> Match orders by ID between the affiliate platform and your analytics. Count orders that were paid a commission and also credited to paid search or email. That number is your de-duplication question.</li>
+    <li><strong>Silent overrides.</strong> Count affiliate commissions reversed because another channel won. If the reason is not written in your terms, each of those is a dispute waiting to happen.</li>
+    <li><strong>Rule in writing vs rule in the platform.</strong> Read the attribution setting in the platform, the terms and the program page. They should say the same thing.</li>
+    <li><strong>Ask three content partners.</strong> Do the clicks they see match the commission you pay? If not, ask what they see. Their answer is often the fastest way to find a tracking or attribution gap.</li>
+  </ol>
+  <p>Reading the result: if a small group of late-journey partners collects most of the commission while content partners show many clicks and few sales, your model is paying for the last step, not for demand. If a lot of orders are paid twice, you need a de-duplication rule. If the platform, the terms and the program page disagree, fix that before anything else - it costs nothing and removes most disputes.</p>
+
+  <h2>What we find most often in live programs</h2>
+  <ul>
+    <li><strong>Nobody chose the model.</strong> The program runs on the platform default, and the terms either do not mention attribution or describe a different rule.</li>
+    <li><strong>Coupon and cashback partners earn the largest share</strong> of commission, while the program manager believes content partners drive the program.</li>
+    <li><strong>De-duplication exists but is not written down.</strong> Paid search or email overrides affiliate credit, partners see unexplained reversals, and support handles the same complaint every month.</li>
+    <li><strong>Influencer codes and tracked clicks conflict.</strong> The same order is credited to a creator's code and to a different partner's click, and the team decides case by case.</li>
+  </ul>
+  <p>Attribution sits between <a href="affiliate-tracking-issues.html">tracking</a>, terms and commission. The wider self-check is in the free <a href="affiliate-program-audit-checklist.html">affiliate program audit checklist</a>.</p>
+
+  <h2>When an audit is worth it</h2>
+  <p>The check above shows whether your model is paying the partners you think it is. An outside audit helps when you need to know how much it costs and what to change first. It makes sense when:</p>
+  <ul>
+    <li>Content partners say they send traffic that never turns into commission.</li>
+    <li>Coupon and cashback partners take most of the commission and you are not sure they bring new customers.</li>
+    <li>Your affiliate platform and your analytics report very different affiliate revenue.</li>
+    <li>You are about to change the attribution rule or add a de-duplication rule and want to know who it will hurt.</li>
+  </ul>
+
+  <h2>What we offer</h2>
+  <p>Our audits review how the program is set up and run, including tracking, attribution, terms and partner mix, from a commercial point of view. They are not a legal review. They are priced in the open on the <a href="../index.html#fees">fee schedule</a>:</p>
+  <ul>
+    <li><strong>Express Audit - $297 one-off.</strong> AI-accelerated, senior-reviewed. The fastest way to know what is broken.
+      <ul>
+        <li>Full program health scorecard</li>
+        <li>Competitor payout benchmark</li>
+        <li>Your top 3 revenue leaks</li>
+        <li>Prioritised 30-day action plan</li>
+        <li>Delivered in 48 hours</li>
+      </ul>
+    </li>
+    <li><strong>Full Audit and Strategy Call - $1,950 one-off.</strong> Everything in Express, plus a working session and a real roadmap.
+      <ul>
+        <li>Everything in the Express Audit</li>
+        <li>Deep recruitment and retention plan</li>
+        <li>60-minute strategy call, recorded</li>
+        <li>Custom 30-day growth roadmap</li>
+        <li>2 weeks of follow-up support</li>
+      </ul>
+    </li>
+  </ul>
+  <p>Both audits carry the same undertaking: if the survey does not identify at least 10x its fee in recoverable revenue, say so within 7 days and the fee is refunded in full.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is affiliate attribution?</h3>
+  <p>Affiliate attribution is the rule that decides which partner earns the commission when a buyer touched more than one affiliate, or an affiliate and another channel, before buying. It is set in the tracking platform, written in the program terms and affected by how paid search, email and other channels are allowed to override affiliate credit.</p>
+  <h3>What attribution model do most affiliate programs use?</h3>
+  <p>Most affiliate programs use last click: the last affiliate click inside the attribution window earns the full commission. It is the default in almost every affiliate platform and network because it is simple to apply and to explain.</p>
+  <h3>Is last-click attribution bad for affiliate programs?</h3>
+  <p>Not always. For quick, low-price purchases with short journeys it works well. For considered purchases with long research, it tends to pay the partner closest to checkout, often coupon and cashback sites, and underpay the content partners who introduced the buyer.</p>
+  <h3>What is affiliate de-duplication?</h3>
+  <p>De-duplication is the rule for sales that both an affiliate and another channel, such as paid search or email, can claim. Some programs let the other channel win and reverse the commission, some pay both, some pay the affiliate. The rule should be written in the terms so partners can see it.</p>
+  <h3>Can I change my affiliate attribution model?</h3>
+  <p>Yes, if your platform supports the new model. Announce the change to partners in advance, apply it only to clicks after the change date, update the terms and the program page, and check two to three months later which partner types gained or lost commission.</p>
+  <div class="article-cta">
+    <p><strong>Do you know which partners your attribution model really pays?</strong> The <a href="../index.html#fees">Affiliate Program Audit</a> checks your attribution rule, cross-channel overlap and partner-type mix against what the program actually pays, finds the commission that goes to the last step instead of to new demand, and ranks the fixes by revenue impact. Express Audit $297, Full Audit $1,950, both fixed-fee and one-off.</p>
+    <a class="btn btn-primary" href="../index.html#fees" data-track="end-audit-affiliate-attribution-models">Request Audit</a>
+  </div>
+  <h2>Related reading</h2>
+  <ul>
+    <li><a href="affiliate-cookie-duration.html">Affiliate cookie duration: how long should your cookie window be?</a></li>
+    <li><a href="affiliate-coupon-leakage.html">Affiliate coupon leakage: how coupon sites and extensions take credit for sales</a></li>
+    <li><a href="affiliate-commission-reversals.html">Affiliate commission reversals: how to set reversal rules partners trust</a></li>
+    <li><a href="affiliate-commission-structure.html">Affiliate commission structure: models, examples and how to choose</a></li>
+    <li><a href="affiliate-tracking-issues.html">Affiliate tracking issues: why partner sales go missing and how to fix them</a></li>
+    <li><a href="index.html">All affiliate program guides</a></li>
+    <li><a href="../revenue-leak-calculator.html">Free revenue leak calculator</a></li>
+  </ul>
+</article>
+
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="logo" href="../index.html#top"><img class="logo-mark" src="../assets/traffic-goat-logo.png" alt="" width="44" height="44" /><span>Traffic Goat</span></a><p>AI Revenue Systems | Affiliate Growth | Monetization Infrastructure</p></div>
+    <div><a href="../index.html#findings">The findings</a><a href="../index.html#surveyor">Surveyor</a><a href="../index.html#fees">Fee schedule</a></div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-track]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (typeof gtag === "function") {
+        gtag("event", "cta_click", { cta: link.dataset.track, destination: link.getAttribute("href"), page: location.pathname });
+      }
+    });
+  });
+</script>
+</body>
+</html>
