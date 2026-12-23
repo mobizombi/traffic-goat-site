@@ -1120,3 +1120,12 @@ body .tier-pill { background: transparent; border: 1px solid var(--rule); color:
 body .tier-14 { border-color: var(--rule); }
 body .tier-30 { border-color: var(--ink-60); color: var(--ink); }
 body .tier-60 { border-color: var(--ink); color: var(--ink); border-width: 2px; }
+
+/* -------------------------------------------------- homepage "New" strip */
+
+.new-strip { display: grid; gap: var(--s-5); }
+.new-card { padding: var(--s-5); }
+.new-card p { margin: var(--s-2) 0 var(--s-4); }
+@media (min-width: 900px) {
+  .new-strip { grid-template-columns: 5fr 6fr; align-items: start; gap: var(--s-6); }
+}
